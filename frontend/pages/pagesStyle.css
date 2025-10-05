@@ -1,0 +1,219 @@
+/* ---------- GLOBAL STYLES ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  color: #222;
+  line-height: 1.6;
+  padding: 0;
+}
+
+/* ---------- HEADER ---------- */
+header {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+  position: relative;
+  border-bottom: 4px solid #1e3a8a;
+}
+
+header .back-link {
+  position: absolute;
+  top: 1.2rem;
+  left: 1rem;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+header .back-link:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+header .subtitle {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+/* ---------- MAIN CONTENT ---------- */
+main.sip-page {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* ---------- SECTION ---------- */
+.section {
+  background: white;
+  padding: 1.5rem 2rem;
+  margin-bottom: 1.5rem;
+  border-radius: 15px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.section:hover {
+  transform: translateY(-2px);
+}
+
+.section h2 {
+  color: #2563eb;
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+}
+
+.section .content {
+  font-size: 1rem;
+  color: #333;
+}
+
+/* ---------- BENEFITS ---------- */
+.benefit {
+  background: #f0f6ff;
+  border-left: 5px solid #3b82f6;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.benefit h4 {
+  color: #1e40af;
+  margin-bottom: 0.4rem;
+}
+
+/* ---------- LISTS ---------- */
+ul,
+ol {
+  margin-left: 1.5rem;
+}
+
+ul li,
+ol li {
+  margin-bottom: 0.5rem;
+}
+
+/* ---------- CHART PLACEHOLDER ---------- */
+.chart-placeholder {
+  background: #f3f4f6;
+  border: 2px dashed #d1d5db;
+  border-radius: 10px;
+  height: 200px;
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6b7280;
+  font-style: italic;
+}
+
+/* ---------- FAQ ---------- */
+.faq {
+  background: #f9fafb;
+  border-left: 4px solid #2563eb;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.faq h3 {
+  color: #1e3a8a;
+  margin-bottom: 0.3rem;
+}
+
+/* ---------- ASK AI ---------- */
+.ask-ai {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+  padding: 2rem;
+  text-align: center;
+  border-radius: 15px;
+}
+
+.ask-ai h2 {
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+}
+
+.ask-ai input {
+  width: 80%;
+  max-width: 400px;
+  padding: 0.7rem;
+  border: none;
+  border-radius: 8px;
+  margin-right: 0.5rem;
+  font-size: 1rem;
+}
+
+.ask-ai button {
+  padding: 0.7rem 1.2rem;
+  border: none;
+  background: #facc15;
+  color: #000;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.ask-ai button:hover {
+  background: #fde047;
+}
+
+#aiResponse {
+  margin-top: 1rem;
+  background: white;
+  color: #111;
+  padding: 1rem;
+  border-radius: 10px;
+  display: inline-block;
+  max-width: 500px;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  text-align: center;
+  color: #555;
+  padding: 1rem;
+  margin-top: 2rem;
+  border-top: 1px solid #e5e7eb;
+  font-size: 0.9rem;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  .section {
+    padding: 1.2rem;
+  }
+
+  .ask-ai input {
+    width: 100%;
+    margin-bottom: 0.8rem;
+  }
+
+  .ask-ai button {
+    width: 100%;
+  }
+}
